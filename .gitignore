@@ -18,3 +18,6 @@ coverage.json
 .idea
 
 .env
+
+# Temporary stub files for missing dependencies
+contracts/extensions/
